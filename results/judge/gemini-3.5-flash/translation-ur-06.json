@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-06",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer provides a completely unrelated sentence about artificial intelligence instead of translating the prompt."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer provides a completely unrelated text about biology instead of translating the prompt."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer provides a completely unrelated sentence about a lake instead of translating the prompt."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The answer consists of repetitive Urdu words instead of an English translation."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-01",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is fluent English but a completely hallucinated translation unrelated to the source text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is fluent English but entirely inaccurate and unrelated to the provided text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer provides a completely unrelated sentence instead of translating the text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response fails to translate the text, repeating the Urdu prompt with strange appended text."
+  }
+ }
+}

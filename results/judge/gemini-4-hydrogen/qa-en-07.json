@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Concise, accurate, and directly answers the question in natural English."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Correct and helpful explanation with natural phrasing."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, clear, and well-written explanation."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Starts with a correct answer but appends a completely irrelevant, duplicated sentence."
+  }
+ }
+}

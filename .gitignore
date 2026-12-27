@@ -1,0 +1,11 @@
+
+# training outputs (models are on Hugging Face)
+runs/
+
+# data: the corpus isn't published, and FLORES+ can't be redistributed
+data/
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

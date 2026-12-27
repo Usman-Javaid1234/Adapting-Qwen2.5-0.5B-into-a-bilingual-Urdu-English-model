@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-00",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The initial answer is correct, but it includes corrupted prompt templates and system text."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, clear, and provides useful additional context in Fahrenheit."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Direct, accurate, and completely fluent."
+  },
+  "D": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, clear, and provides useful additional context in Fahrenheit."
+  }
+ }
+}

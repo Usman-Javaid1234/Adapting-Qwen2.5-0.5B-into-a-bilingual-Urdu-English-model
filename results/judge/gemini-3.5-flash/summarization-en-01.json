@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-01",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate summary, though it slightly exceeds the sentence limit with three sentences."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows length constraints well, but incorrectly implies Island Parish and Balamory are part of this documentary."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Mistakes 'The Four Part Series' as the title and incorrectly states the film has already increased visitor numbers."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Incorrectly states that the new series is titled 'Island Parish'."
+  }
+ }
+}

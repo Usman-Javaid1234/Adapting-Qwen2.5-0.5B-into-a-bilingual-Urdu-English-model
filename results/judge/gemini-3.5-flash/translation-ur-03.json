@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The translation is completely incorrect and contains hallucinated text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 1,
+   "comment": "Failed to translate the sentence into English, merely repeating the original Urdu prompt with random characters at the end."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely incorrect and completely unrelated to the source text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely incorrect and hallucinates unrelated subject matter."
+  }
+ }
+}

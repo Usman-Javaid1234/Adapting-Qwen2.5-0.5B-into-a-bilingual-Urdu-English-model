@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-02",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response consists of repetitive code symbols and gibberish."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The summary is incomplete, poorly constructed grammatically, and misses the main points of the text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is in English, completely hallucinated, and unrelated to the source text."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "The Urdu is fluent, but it misinterprets facts from the text by confusing party leaders and alliances."
+  }
+ }
+}

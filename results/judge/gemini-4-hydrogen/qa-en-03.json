@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_base",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Only one sentence long, inaccurately attributes scattering to water droplets, and omits why blue light scatters more."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and gives scientifically incorrect explanations involving reflection and color mixing."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the two-sentence limit but is completely inaccurate scientifically by blaming refraction off trees and buildings."
+  },
+  "D": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Mostly accurate explanation of scattering by atmospheric gases, though it uses three sentences instead of two."
+  }
+ }
+}

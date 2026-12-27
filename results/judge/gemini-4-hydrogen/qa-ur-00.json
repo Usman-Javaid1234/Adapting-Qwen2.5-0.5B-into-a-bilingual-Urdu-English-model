@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-00",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The answer is factually incorrect and semantically nonsensical despite using Urdu words."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is ungrammatical gibberish that does not answer the question."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer consists of completely unrelated and incoherent Urdu fragments."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "The answer is in the wrong language and discusses an unrelated topic."
+  }
+ }
+}

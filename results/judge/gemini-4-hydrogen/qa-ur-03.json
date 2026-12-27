@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Repeats parts of the prompt in an unnatural way without actually answering the question."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Grammatically broken and fails to provide any meaningful answer."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Completely irrelevant and incoherent text about vegetables and meters."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "Consists solely of a long string of numbers with no Urdu text or answer."
+  }
+ }
+}

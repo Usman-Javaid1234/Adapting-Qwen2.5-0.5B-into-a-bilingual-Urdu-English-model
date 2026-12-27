@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-05",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The response is irrelevant, glitched, and mostly in English."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response consists of complete gibberish and does not answer the prompt."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The sentence is fluent Urdu, but the date provided (1965) is factually incorrect (the first martial law in Pakistan was in 1958)."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response is grammatically incomplete, nonsensical, and fails to provide a date."
+  }
+ }
+}

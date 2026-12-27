@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-06",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is accurate, clearly explained, and fluent."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer provides the correct calculation using clear LaTeX formatting."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is fully correct and provides a well-structured step-by-step explanation."
+  },
+  "D": {
+   "correctness": 4,
+   "fluency": 3,
+   "language": 5,
+   "comment": "The core answer is correct, but it ends with a truncated glitch word ('ratulations!')."
+  }
+ }
+}

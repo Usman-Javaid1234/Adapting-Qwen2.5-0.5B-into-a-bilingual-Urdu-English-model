@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-09",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The response is repetitive gibberish."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response is factually incorrect and grammatically awkward nonsense."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is an incomplete sentence fragment that does not answer the question."
+  },
+  "D": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The response accurately and naturally answers the question in clear Urdu."
+  }
+ }
+}

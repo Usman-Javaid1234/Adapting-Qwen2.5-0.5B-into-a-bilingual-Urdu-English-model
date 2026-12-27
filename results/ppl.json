@@ -1,0 +1,130 @@
+{
+  "base": {
+    "path": "Qwen/Qwen2.5-0.5B",
+    "urdu": {
+      "loss": 2.62928,
+      "ppl": 13.864,
+      "bpb": 1.4117,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.69733,
+      "ppl": 14.84,
+      "bpb": 0.839,
+      "tokens": 998448
+    },
+    "seconds": 305.0
+  },
+  "cpt_u100_5M": {
+    "path": "runs\\cpt_u100_5M",
+    "urdu": {
+      "loss": 1.98166,
+      "ppl": 7.255,
+      "bpb": 1.064,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.76431,
+      "ppl": 15.868,
+      "bpb": 0.8599,
+      "tokens": 998448
+    },
+    "seconds": 309.8
+  },
+  "cpt_u50_5M": {
+    "path": "runs\\cpt_u50_5M",
+    "urdu": {
+      "loss": 2.09228,
+      "ppl": 8.103,
+      "bpb": 1.1234,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.68987,
+      "ppl": 14.73,
+      "bpb": 0.8367,
+      "tokens": 998448
+    },
+    "seconds": 339.4
+  },
+  "cpt_u75_20M": {
+    "path": "runs\\cpt_u75_20M",
+    "urdu": {
+      "loss": 1.73887,
+      "ppl": 5.691,
+      "bpb": 0.9336,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.70616,
+      "ppl": 14.972,
+      "bpb": 0.8418,
+      "tokens": 998448
+    },
+    "seconds": 342.9
+  },
+  "cpt_u75_5M": {
+    "path": "runs\\cpt_u75_5M",
+    "urdu": {
+      "loss": 2.03296,
+      "ppl": 7.637,
+      "bpb": 1.0915,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.69921,
+      "ppl": 14.868,
+      "bpb": 0.8396,
+      "tokens": 998448
+    },
+    "seconds": 267.6
+  },
+  "instruct": {
+    "path": "Qwen/Qwen2.5-0.5B-Instruct",
+    "urdu": {
+      "loss": 2.69695,
+      "ppl": 14.834,
+      "bpb": 1.448,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.75364,
+      "ppl": 15.7,
+      "bpb": 0.8565,
+      "tokens": 998448
+    },
+    "seconds": 751.5
+  },
+  "sft_base": {
+    "path": "runs\\sft_base",
+    "urdu": {
+      "loss": 2.37105,
+      "ppl": 10.709,
+      "bpb": 1.2731,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.74338,
+      "ppl": 15.539,
+      "bpb": 0.8534,
+      "tokens": 998448
+    },
+    "seconds": 259.6
+  },
+  "sft_cpt": {
+    "path": "runs\\sft_cpt",
+    "urdu": {
+      "loss": 1.82275,
+      "ppl": 6.189,
+      "bpb": 0.9787,
+      "tokens": 1023000
+    },
+    "english": {
+      "loss": 2.75101,
+      "ppl": 15.658,
+      "bpb": 0.8557,
+      "tokens": 998448
+    },
+    "seconds": 267.5
+  }
+}

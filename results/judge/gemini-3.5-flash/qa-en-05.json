@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-05",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is completely accurate, clear, and directly answers the question."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 3,
+   "comment": "The initial answer is correct, but it ends with severe system prompt leakage and gibberish."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is accurate, fluent, and directly answers the prompt."
+  },
+  "D": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer correctly names the process and provides accurate, helpful additional context."
+  }
+ }
+}

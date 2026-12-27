@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Copies part of the poem verbatim and cuts off mid-word instead of summarizing."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Produces incomplete, incoherent fragments that fail to summarize the text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "Provides a completely hallucinated English translation instead of an Urdu summary."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 4,
+   "comment": "Copies sentences verbatim without a subject and ends abruptly with an out-of-place English word."
+  }
+ }
+}

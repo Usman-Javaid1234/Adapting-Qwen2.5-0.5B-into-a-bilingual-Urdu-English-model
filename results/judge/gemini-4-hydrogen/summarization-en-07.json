@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Follows the sentence limit but contains major factual errors about 1773 and a minor subject-verb agreement error."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate and well-written, but fails the one-to-two-sentence constraint by using four sentences."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and misrepresents the temporary export bar, the Royal Academy, and the paintings' purpose."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the sentence limit and invents multiple facts, including a 2024 extension and a temporary London display."
+  }
+ }
+}

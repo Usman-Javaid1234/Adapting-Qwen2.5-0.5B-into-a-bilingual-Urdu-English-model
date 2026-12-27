@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-05",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and misattributes the police statement about criminal offences to the Civil Aviation Authority."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the maximum limit of two sentences and fails to mention the hazard posed to pilots."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Captures the main point accurately and concisely within one sentence."
+  },
+  "D": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Introduces a factual error by stating 'thousands of deaths' instead of 'hundreds of lives'."
+  }
+ }
+}

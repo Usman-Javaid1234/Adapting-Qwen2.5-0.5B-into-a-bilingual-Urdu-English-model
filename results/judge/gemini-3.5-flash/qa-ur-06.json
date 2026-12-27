@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-06",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is incomplete, consisting of just a single word."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response merely repeats the prompt with nonsensical Urdu text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response provides incorrect information with unnatural sentence structure."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "The answer is grammatically decent but incorrectly identifies the sport."
+  }
+ }
+}

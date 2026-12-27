@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-04",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is factually completely incorrect, though written in grammatical Urdu."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer is a meaningless single-word fragment that does not address the question."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "The answer is nonsensical and completely incorrect regarding the full form of laser."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is factually completely incorrect, despite being a grammatical Urdu sentence."
+  }
+ }
+}

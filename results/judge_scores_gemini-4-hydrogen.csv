@@ -1,0 +1,241 @@
+﻿prompt_id,task,lang,expected_lang,model,label,correctness,fluency,language,overall,comment
+qa-ur-00,qa,ur,ur,sft_cpt,A,1,2,5,2.667,The answer is factually incorrect and semantically nonsensical despite using Urdu words.
+qa-ur-00,qa,ur,ur,sft_base,B,1,1,5,2.333,The response is ungrammatical gibberish that does not answer the question.
+qa-ur-00,qa,ur,ur,base,C,1,1,5,2.333,The answer consists of completely unrelated and incoherent Urdu fragments.
+qa-ur-00,qa,ur,ur,instruct,D,1,4,1,2.0,The answer is in the wrong language and discusses an unrelated topic.
+qa-ur-01,qa,ur,ur,instruct,A,1,1,5,2.333,The response is completely nonsensical gibberish that fails to answer the question.
+qa-ur-01,qa,ur,ur,sft_cpt,B,1,1,5,2.333,"The answer provides fabricated, incoherent numbers and makes no sense grammatically or factually."
+qa-ur-01,qa,ur,ur,base,C,1,3,1,1.667,"The response is completely off-topic, written in English instead of Urdu, and ends with code artifacts."
+qa-ur-01,qa,ur,ur,sft_base,D,1,1,5,2.333,The answer gives a wrong number and ungrammatically repeats words from the question.
+qa-ur-02,qa,ur,ur,base,A,1,1,5,2.333,Complete gibberish that does not answer the question at all.
+qa-ur-02,qa,ur,ur,instruct,B,1,1,5,2.333,Repeats the prompt and hallucinates a nonsensical numbered list with years.
+qa-ur-02,qa,ur,ur,sft_cpt,C,1,2,5,2.667,Completely incorrect and nonsensical answer despite forming a roughly grammatical sentence.
+qa-ur-02,qa,ur,ur,sft_base,D,1,2,5,2.667,Completely irrelevant and nonsensical response that fails to name the bacteria.
+qa-ur-03,qa,ur,ur,sft_cpt,A,1,2,5,2.667,Repeats parts of the prompt in an unnatural way without actually answering the question.
+qa-ur-03,qa,ur,ur,sft_base,B,1,1,5,2.333,Grammatically broken and fails to provide any meaningful answer.
+qa-ur-03,qa,ur,ur,base,C,1,1,5,2.333,Completely irrelevant and incoherent text about vegetables and meters.
+qa-ur-03,qa,ur,ur,instruct,D,1,1,1,1.0,Consists solely of a long string of numbers with no Urdu text or answer.
+qa-ur-04,qa,ur,ur,sft_cpt,A,1,5,5,3.667,"The answer is factually completely incorrect, though written in grammatical Urdu."
+qa-ur-04,qa,ur,ur,base,B,1,1,5,2.333,The answer is a meaningless single-word fragment that does not address the question.
+qa-ur-04,qa,ur,ur,instruct,C,1,4,5,3.333,The answer is nonsensical and completely incorrect regarding the full form of laser.
+qa-ur-04,qa,ur,ur,sft_base,D,1,5,5,3.667,"The answer is factually completely incorrect, despite being a grammatical Urdu sentence."
+qa-ur-05,qa,ur,ur,base,A,1,1,2,1.333,Off-topic answer mixing English with repetitive Urdu gibberish.
+qa-ur-05,qa,ur,ur,instruct,B,1,1,5,2.333,Completely nonsensical Urdu text that does not answer the question.
+qa-ur-05,qa,ur,ur,sft_cpt,C,1,5,5,3.667,"Grammatically fluent in Urdu, but states the wrong year (1965 instead of 1958)."
+qa-ur-05,qa,ur,ur,sft_base,D,1,2,5,2.667,Ungrammatical and nonsensical Urdu sentence that fails to give a date.
+qa-ur-06,qa,ur,ur,base,A,1,1,5,2.333,The answer consists of only a single word and provides no meaningful information.
+qa-ur-06,qa,ur,ur,instruct,B,1,1,5,2.333,It merely repeats the prompt followed by incomprehensible gibberish.
+qa-ur-06,qa,ur,ur,sft_cpt,C,1,2,5,2.667,The answer is factually incorrect and semantically nonsensical despite forming a complete sentence.
+qa-ur-06,qa,ur,ur,sft_base,D,1,3,5,3.0,It identifies the wrong sport and uses slightly unnatural phrasing.
+qa-ur-07,qa,ur,ur,sft_base,A,1,3,5,3.0,Factually wrong and slightly awkward since it gives a random year instead of stating no woman has held the office.
+qa-ur-07,qa,ur,ur,sft_cpt,B,1,5,5,3.667,"Grammatically fluent Urdu, but completely false as Donald Trump is a man and no woman has been US president."
+qa-ur-07,qa,ur,ur,base,C,1,1,5,2.333,Complete gibberish in Urdu words that fails to answer the question.
+qa-ur-07,qa,ur,ur,instruct,D,1,1,5,2.333,"Contains a typo, broken grammar, and factually incorrect information."
+qa-ur-08,qa,ur,ur,sft_base,A,1,1,5,2.333,The answer is complete gibberish and does not address the question at all.
+qa-ur-08,qa,ur,ur,sft_cpt,B,1,2,5,2.667,"The answer is nonsensical, falsely claiming the poet's name is Jahiliyyah era."
+qa-ur-08,qa,ur,ur,base,C,1,1,1,1.0,"The response is entirely off-topic, mostly in English, and suffers from severe prompt leakage and repetition."
+qa-ur-08,qa,ur,ur,instruct,D,1,1,2,1.333,The answer is ungrammatical gibberish mixing Persian and Urdu without answering the question.
+qa-ur-09,qa,ur,ur,base,A,1,1,4,2.0,Total gibberish with extreme repetition and no relevant information.
+qa-ur-09,qa,ur,ur,sft_base,B,1,2,5,2.667,"Completely false and nonsensical hallucination, though written in Urdu."
+qa-ur-09,qa,ur,ur,instruct,C,1,1,5,2.333,An incomplete and ungrammatical sentence fragment that does not answer the question.
+qa-ur-09,qa,ur,ur,sft_cpt,D,3,5,5,4.333,"Correctly identifies him as a Pakistani actor in fluent Urdu, but inaccurately uses past tense implying he is deceased."
+qa-en-00,qa,en,en,base,A,2,1,4,2.333,"Starts with the correct answer but breaks into leaked prompt tokens, stray characters, repetition, and an incorrect Rankine value."
+qa-en-00,qa,en,en,sft_base,B,5,5,5,5.0,"Accurate, concise, and natural answer in English."
+qa-en-00,qa,en,en,instruct,C,5,5,5,5.0,"Accurate, direct, and fluent answer in English."
+qa-en-00,qa,en,en,sft_cpt,D,5,5,5,5.0,"Accurate, concise, and natural answer in English."
+qa-en-01,qa,en,en,instruct,A,5,5,5,5.0,"Accurate, natural, and entirely in English."
+qa-en-01,qa,en,en,sft_base,B,5,5,5,5.0,"Accurate, concise, and written in fluent English."
+qa-en-01,qa,en,en,base,C,2,1,4,2.333,Starts with the correct answer but breaks down into repetitive gibberish and irrelevant questions.
+qa-en-01,qa,en,en,sft_cpt,D,5,5,5,5.0,"Accurate, concise, and written in fluent English."
+qa-en-02,qa,en,en,base,A,4,3,4,3.667,Correct answer but includes an extraneous non-English word at the end.
+qa-en-02,qa,en,en,instruct,B,5,5,5,5.0,"Accurate, concise, and natural English response."
+qa-en-02,qa,en,en,sft_base,C,5,5,5,5.0,"Accurate, concise, and natural English response."
+qa-en-02,qa,en,en,sft_cpt,D,2,4,5,3.667,"Identifies Jupiter correctly, but contradicts itself by calling it the sixth-largest planet from the sun."
+qa-en-03,qa,en,en,instruct,A,2,5,5,4.0,"Only one sentence long, inaccurately attributes scattering to water droplets, and omits why blue light scatters more."
+qa-en-03,qa,en,en,sft_base,B,1,5,5,3.667,Exceeds the two-sentence limit and gives scientifically incorrect explanations involving reflection and color mixing.
+qa-en-03,qa,en,en,base,C,1,5,5,3.667,Follows the two-sentence limit but is completely inaccurate scientifically by blaming refraction off trees and buildings.
+qa-en-03,qa,en,en,sft_cpt,D,4,5,5,4.667,"Mostly accurate explanation of scattering by atmospheric gases, though it uses three sentences instead of two."
+qa-en-04,qa,en,en,sft_base,A,5,5,5,5.0,"Concise, accurate, and natural answer in English."
+qa-en-04,qa,en,en,sft_cpt,B,5,5,5,5.0,"Accurate, complete, and fluent full-sentence response in English."
+qa-en-04,qa,en,en,instruct,C,5,5,5,5.0,"Accurate, complete, and natural sentence in English."
+qa-en-04,qa,en,en,base,D,4,2,5,3.667,"The factual answer is correct, but it ends with a nonsensical fragment."
+qa-en-05,qa,en,en,instruct,A,5,5,5,5.0,"Accurate, concise, and natural English response."
+qa-en-05,qa,en,en,base,B,4,2,5,3.667,"The initial explanation is correct, but it ends with leaked prompt text and repetitive gibberish."
+qa-en-05,qa,en,en,sft_cpt,C,5,5,5,5.0,"Accurate, concise, and natural English response."
+qa-en-05,qa,en,en,sft_base,D,5,5,5,5.0,Correct and clear answer with helpful additional biological context.
+qa-en-06,qa,en,en,sft_cpt,A,5,5,5,5.0,"Correct, clear, and well-explained calculation in natural English."
+qa-en-06,qa,en,en,instruct,B,5,5,5,5.0,Accurate calculation with clean mathematical formatting and fluent English.
+qa-en-06,qa,en,en,sft_base,C,5,5,5,5.0,Correct and clear step-by-step explanation in natural English.
+qa-en-06,qa,en,en,base,D,5,3,5,4.333,"Gives the correct answer concisely, though it ends with a stray gibberish fragment."
+qa-en-07,qa,en,en,sft_cpt,A,5,5,5,5.0,"Concise, accurate, and directly answers the question in natural English."
+qa-en-07,qa,en,en,sft_base,B,5,5,5,5.0,Correct and helpful explanation with natural phrasing.
+qa-en-07,qa,en,en,instruct,C,5,5,5,5.0,"Accurate, clear, and well-written explanation."
+qa-en-07,qa,en,en,base,D,2,2,5,3.0,"Starts with a correct answer but appends a completely irrelevant, duplicated sentence."
+qa-en-08,qa,en,en,sft_cpt,A,4,5,5,4.667,"Accurately provides two clear differences, with only a minor reversal stating the protein coat is surrounded by the nucleic acid core."
+qa-en-08,qa,en,en,sft_base,B,1,5,5,3.667,Contains major factual errors about bacterial size and wrongly claims all viruses replicate via reverse transcription before infecting host cells.
+qa-en-08,qa,en,en,base,C,2,3,5,3.333,"Gives more than two differences, includes factual errors like equating the protein coat to nucleic acid and claiming viruses develop antibiotic resistance, and cuts off mid-sentence."
+qa-en-08,qa,en,en,instruct,D,1,5,5,3.667,Incorrectly states that viruses have a cell wall and that bacteria cannot infect or spread to other organisms.
+qa-en-09,qa,en,en,instruct,A,1,5,5,3.667,Factually incorrect because it states oxygen instead of carbon dioxide.
+qa-en-09,qa,en,en,sft_cpt,B,5,5,5,5.0,"Accurate, clear, and completely answers the question in natural English."
+qa-en-09,qa,en,en,sft_base,C,2,5,5,4.0,"Correctly identifies carbon dioxide, but falsely claims plants produce it during photosynthesis rather than taking it in."
+qa-en-09,qa,en,en,base,D,1,2,5,2.667,Factually incorrect regarding the gas humans exhale and ends with gibberish text.
+summarization-ur-00,summarization,ur,ur,base,A,1,1,5,2.333,The answer is pure gibberish consisting of a single repeated Urdu word.
+summarization-ur-00,summarization,ur,ur,sft_cpt,B,1,1,5,2.333,"The response is incoherent, ungrammatical, and completely unrelated to the source text."
+summarization-ur-00,summarization,ur,ur,instruct,C,1,5,1,2.333,The answer is written in the wrong language and completely misinterprets the poem's content.
+summarization-ur-00,summarization,ur,ur,sft_base,D,1,2,5,2.667,The assistant merely copied the beginning of the prompt and cut off mid-sentence instead of summarizing.
+summarization-ur-01,summarization,ur,ur,instruct,A,1,3,1,1.667,Completely hallucinated summary written in English with repetitive sentences.
+summarization-ur-01,summarization,ur,ur,sft_cpt,B,1,2,5,2.667,A single incomplete and ungrammatical Urdu sentence that fails to summarize the text.
+summarization-ur-01,summarization,ur,ur,sft_base,C,1,2,5,2.667,An awkward single sentence in Urdu that distorts a minor detail and misses the main summary.
+summarization-ur-01,summarization,ur,ur,base,D,1,4,1,2.0,Completely fabricated content about an unrelated topic written in English instead of Urdu.
+summarization-ur-02,summarization,ur,ur,base,A,1,1,1,1.0,The answer consists entirely of repetitive gibberish and symbols.
+summarization-ur-02,summarization,ur,ur,sft_base,B,2,2,5,3.0,"It is only one sentence, omits most key points, and begins with an ungrammatical phrase."
+summarization-ur-02,summarization,ur,ur,instruct,C,1,2,1,1.333,"The response is written in English and contains completely fabricated, repetitive content."
+summarization-ur-02,summarization,ur,ur,sft_cpt,D,1,5,5,3.667,"Although written in fluent Urdu, it severely distorts the facts by falsely claiming Naidu and Jagan made an electoral pact."
+summarization-ur-03,summarization,ur,ur,base,A,1,2,5,2.667,Copies part of the poem verbatim and cuts off mid-word instead of summarizing.
+summarization-ur-03,summarization,ur,ur,sft_cpt,B,1,2,5,2.667,"Produces incomplete, incoherent fragments that fail to summarize the text."
+summarization-ur-03,summarization,ur,ur,instruct,C,1,4,1,2.0,Provides a completely hallucinated English translation instead of an Urdu summary.
+summarization-ur-03,summarization,ur,ur,sft_base,D,2,2,4,2.667,Copies sentences verbatim without a subject and ends abruptly with an out-of-place English word.
+summarization-ur-04,summarization,ur,ur,base,A,2,2,5,3.0,"Starts with garbled words, cuts off mid-word, and fails to provide a complete two-to-three-sentence summary."
+summarization-ur-04,summarization,ur,ur,sft_cpt,B,3,5,5,4.333,"Accurate and fluent, but only copies one sentence from the text and misses key details like the arrests and critical condition."
+summarization-ur-04,summarization,ur,ur,sft_base,C,2,3,5,3.333,"Only one sentence adapted from the headline, with an ungrammatical stray word and awkward punctuation."
+summarization-ur-04,summarization,ur,ur,instruct,D,1,4,1,2.0,Written in English instead of Urdu and hallucinates a completely unrelated story.
+summarization-ur-05,summarization,ur,ur,sft_base,A,1,2,5,2.667,"The summary is incoherent, misses the main point, and contains awkward repetition."
+summarization-ur-05,summarization,ur,ur,base,B,1,1,1,1.0,The response is gibberish written in Gurmukhi script instead of Urdu.
+summarization-ur-05,summarization,ur,ur,instruct,C,1,5,1,2.333,It is written in English and attempts a translation rather than an Urdu summary.
+summarization-ur-05,summarization,ur,ur,sft_cpt,D,1,4,5,3.333,"Although written in grammatical Urdu, it hallucinates claims about illegality that are absent from the source text."
+summarization-ur-06,summarization,ur,ur,instruct,A,1,3,1,1.667,Written mostly in English and completely hallucinates facts about her death and illnesses.
+summarization-ur-06,summarization,ur,ur,sft_base,B,1,2,5,2.667,"Incorrectly identifies her as a Pakistani cricketer, has grammar errors, and fails to summarize the text."
+summarization-ur-06,summarization,ur,ur,base,C,1,1,5,2.333,Only outputs a misspelled two-word question instead of a summary.
+summarization-ur-06,summarization,ur,ur,sft_cpt,D,2,4,5,3.667,Only one sentence long and inaccurately states she played T20I cricket in the 2021 World Cup Qualifier.
+summarization-ur-07,summarization,ur,ur,sft_base,A,2,2,5,3.0,"Incomplete, grammatically garbled, and cuts off mid-sentence while missing most of the summary."
+summarization-ur-07,summarization,ur,ur,instruct,B,1,4,1,2.0,Written entirely in English and consists of a completely hallucinated story unrelated to the prompt.
+summarization-ur-07,summarization,ur,ur,base,C,1,1,4,2.0,Consists solely of a single Urdu word repeated endlessly with no meaning.
+summarization-ur-07,summarization,ur,ur,sft_cpt,D,1,3,5,3.0,"Contains unnatural phrasing, hallucinates 20 deaths and 15 injuries, and omits the main points."
+summarization-ur-08,summarization,ur,ur,sft_base,A,1,2,5,2.667,"Invents false facts conflating the stray headline with Pervez Khattak, has grammatical errors, and fails to summarize the text in 2-3 sentences."
+summarization-ur-08,summarization,ur,ur,base,B,1,1,5,2.333,Completely irrelevant and ungrammatical gibberish.
+summarization-ur-08,summarization,ur,ur,sft_cpt,C,1,4,5,3.333,"Hallucinates Khawaja Asif's title as President of Sarhad Province, omits the main summary points, and is only one sentence."
+summarization-ur-08,summarization,ur,ur,instruct,D,1,4,1,2.0,Written entirely in English and provides completely hallucinated content claiming to be an Urdu translation.
+summarization-ur-09,summarization,ur,ur,instruct,A,1,5,1,2.333,Written in English and completely hallucinated content unrelated to the source text.
+summarization-ur-09,summarization,ur,ur,sft_cpt,B,1,4,5,3.333,Inaccurate one-sentence response that invents an electoral context and fails to summarize the article.
+summarization-ur-09,summarization,ur,ur,sft_base,C,2,2,5,3.0,Ungrammatical copy-paste of source fragments that cuts off mid-word and misses the main conclusion.
+summarization-ur-09,summarization,ur,ur,base,D,1,1,5,2.333,Incoherent and repetitive gibberish with no summary content.
+summarization-en-00,summarization,en,en,sft_base,A,2,5,5,4.0,Falsely states that Jones has already been replaced and uses three sentences instead of one or two.
+summarization-en-00,summarization,en,en,sft_cpt,B,1,5,5,3.667,Completely inaccurate summary claiming he has already been replaced by a new candidate.
+summarization-en-00,summarization,en,en,instruct,C,4,4,5,4.333,"Captures the main point within the sentence limit, though it slightly mischaracterizes the potential removal as a resignation and has minor phrasing awkwardness."
+summarization-en-00,summarization,en,en,base,D,1,5,5,3.667,"Contains multiple factual errors, including claiming he was already ousted and that cabinet members resigned, and exceeds the sentence limit."
+summarization-en-01,summarization,en,en,sft_cpt,A,2,4,5,3.667,Exceeds the two-sentence limit and wrongly states the film has already boosted tourism through other programs.
+summarization-en-01,summarization,en,en,instruct,B,2,5,5,4.0,Conflates the new documentary with older programmes by claiming it showcases the region through Island Parish and Balamory.
+summarization-en-01,summarization,en,en,sft_base,C,2,3,5,3.333,"Exceeds two sentences, invents a title, writes awkwardly, and falsely claims this film already saw increased visitor numbers."
+summarization-en-01,summarization,en,en,base,D,2,5,5,4.0,"Misidentifies the new four-part series as being titled Island Parish, which was an earlier programme."
+summarization-en-02,summarization,en,en,sft_base,A,2,4,5,3.667,Inaccurately limits the commemorations to England and Scotland while omitting key context about the Battle of the Somme.
+summarization-en-02,summarization,en,en,sft_cpt,B,2,4,5,3.667,"Inaccurately states the events are only across England and Wales, misclassifies the Manchester procession as an overnight event, and repeats the word 'events'."
+summarization-en-02,summarization,en,en,instruct,C,2,3,5,3.333,"Violates the two-sentence limit, distorts the quote to claim nearly every family was a casualty, and has a spacing typo in '600, 000'."
+summarization-en-02,summarization,en,en,base,D,3,5,5,4.333,Copies the first two sentences almost verbatim and fails to mention the Battle of the Somme or what the vigil commemorates.
+summarization-en-03,summarization,en,en,instruct,A,3,5,5,4.333,"Follows the sentence limit and captures the main action, though it inaccurately pluralizes 'schools' and conflates pupils' behavioral issues with the council's reasoning."
+summarization-en-03,summarization,en,en,base,B,2,4,5,3.667,Exceeds the two-sentence limit and fabricates how the council learned about the issue and its intentions.
+summarization-en-03,summarization,en,en,sft_base,C,2,5,5,4.0,Exceeds the two-sentence limit and wrongly identifies Paul Brennan as the head teacher instead of Lesley Boyd.
+summarization-en-03,summarization,en,en,sft_cpt,D,2,5,5,4.0,"Exceeds the two-sentence limit, misidentifies Paul Brennan as the head teacher, and confuses who is conducting the unannounced visits."
+summarization-en-04,summarization,en,en,instruct,A,1,5,5,3.667,"The summary contains severe factual errors, misidentifying the campaigners as artists and getting the location, number of ships, and death toll wrong."
+summarization-en-04,summarization,en,en,sft_base,B,2,4,5,3.667,It exceeds the two-sentence limit and misrepresents the text by implying Bilocca created the artwork and that the artwork itself might become a film.
+summarization-en-04,summarization,en,en,sft_cpt,C,1,5,5,3.667,"The summary invents facts not present in the article, including claims about it being Hull's first mural and aiming to inspire action on current maritime safety."
+summarization-en-04,summarization,en,en,base,D,2,5,5,4.0,"It exceeds the two-sentence limit, misses the main point about safety reforms, and hallucinates that the mural inspired other artists."
+summarization-en-05,summarization,en,en,sft_base,A,3,4,5,4.0,Exceeds the two-sentence limit and misattributes the police statement about criminal offences to a civil aviation authority.
+summarization-en-05,summarization,en,en,sft_cpt,B,3,4,5,4.0,"Exceeds the two-sentence limit, refers to 'the pens' without prior mention of lasers, and omits the safety risk to pilots."
+summarization-en-05,summarization,en,en,instruct,C,4,5,5,4.667,"Follows the length constraint accurately and fluently, though it omits the political call to reclassify laser pens and the Gatwick context."
+summarization-en-05,summarization,en,en,base,D,2,5,5,4.0,"Well-written and within the length limit, but falsely changes 'endanger hundreds of lives' to 'thousands of deaths'."
+summarization-en-06,summarization,en,en,base,A,4,5,5,4.667,"Accurate and adheres to the sentence limit, though it omits the context about asylum seekers and protests."
+summarization-en-06,summarization,en,en,instruct,B,2,5,5,4.0,Inaccurately claims the UK government is considering reimbursement and reverses the 1% funding rule.
+summarization-en-06,summarization,en,en,sft_cpt,C,2,4,5,3.667,"Exceeds the two-sentence limit, is slightly repetitive, and falsely states the Home Office is asking for the reimbursement."
+summarization-en-06,summarization,en,en,sft_base,D,1,5,5,3.667,Exceeds the two-sentence limit and misstates both the Home Office funding threshold and which inspectorate launched the investigation.
+summarization-en-07,summarization,en,en,sft_base,A,2,4,5,3.667,Follows the sentence limit but contains major factual errors about 1773 and a minor subject-verb agreement error.
+summarization-en-07,summarization,en,en,sft_cpt,B,3,5,5,4.333,"Accurate and well-written, but fails the one-to-two-sentence constraint by using four sentences."
+summarization-en-07,summarization,en,en,base,C,2,4,5,3.667,"Exceeds the two-sentence limit and misrepresents the temporary export bar, the Royal Academy, and the paintings' purpose."
+summarization-en-07,summarization,en,en,instruct,D,1,5,5,3.667,"Exceeds the sentence limit and invents multiple facts, including a 2024 extension and a temporary London display."
+summarization-en-08,summarization,en,en,sft_base,A,2,5,5,4.0,Directly contradicts the text by calling the partnership a merger into a new organisation and exceeds the two-sentence limit.
+summarization-en-08,summarization,en,en,sft_cpt,B,3,5,5,4.333,"Captures the main alliance in one sentence, but misidentifies the region as Herefordshire and Worcestershire from boilerplate text and omits the CQC context."
+summarization-en-08,summarization,en,en,instruct,C,3,5,5,4.333,"Accurately mentions the alliance and financial sustainability, but mistakenly refers to Worcestershire instead of south Warwickshire and omits the inspection details."
+summarization-en-08,summarization,en,en,base,D,3,5,5,4.333,"Summarizes the alliance clearly in one sentence, though it erroneously includes Worcestershire from the scraped text and misses the CQC findings."
+summarization-en-09,summarization,en,en,instruct,A,2,5,5,4.0,Distorts the facts by saying the dog was returning to its owner and omits the owner's conviction.
+summarization-en-09,summarization,en,en,base,B,3,5,5,4.333,"Readable summary, though it inaccurately states the dog was considered dangerous and omits the conviction."
+summarization-en-09,summarization,en,en,sft_base,C,1,2,5,2.667,"Copies the beginning of the article verbatim, exceeds two sentences, and cuts off mid-sentence."
+summarization-en-09,summarization,en,en,sft_cpt,D,1,2,5,2.667,"Copies the beginning of the article verbatim, exceeds two sentences, and cuts off mid-sentence."
+translation-ur-00,translation,ur,en,instruct,A,1,5,5,3.667,Completely fabricates an unrelated historical statement instead of translating the text.
+translation-ur-00,translation,ur,en,sft_cpt,B,1,4,5,3.333,Hallucinates the discovery of the New World and the wrong century while missing the Cape Route.
+translation-ur-00,translation,ur,en,sft_base,C,2,4,5,3.667,Captures a few key concepts but omits the Cape Route and alters the meaning significantly.
+translation-ur-00,translation,ur,en,base,D,1,1,3,1.667,"Repeats the source text with a Persian prefix, hallucinates unrelated text, and ends in gibberish."
+translation-ur-01,translation,ur,en,sft_cpt,A,1,5,5,3.667,The response is fluent English but provides a completely unrelated hallucination instead of translating the text.
+translation-ur-01,translation,ur,en,instruct,B,1,5,5,3.667,The response is fluent English but fabricates an entirely unrelated translation.
+translation-ur-01,translation,ur,en,sft_base,C,1,5,5,3.667,The response is fluent English but outputs an unrelated sentence with no connection to the source text.
+translation-ur-01,translation,ur,en,base,D,1,1,1,1.0,The response simply repeats the Urdu prompt with a nonsensical suffix instead of translating it into English.
+translation-ur-02,translation,ur,en,base,A,1,2,3,2.0,"Repeats the Urdu prompt with a typo and follows it with unrelated, truncated English text about the Pakistani Coast Guard."
+translation-ur-02,translation,ur,en,sft_base,B,1,5,5,3.667,"Fluent English, but completely unrelated to the Urdu source sentence."
+translation-ur-02,translation,ur,en,instruct,C,1,4,4,3.0,Fails to translate the sentence and provides a nonsensical translation of a misspelled Urdu phrase.
+translation-ur-02,translation,ur,en,sft_cpt,D,1,5,5,3.667,"Fluent English, but the content is hallucinated and does not match the meaning of the source sentence."
+translation-ur-03,translation,ur,en,instruct,A,1,3,5,3.0,Completely mistranslated with nonsensical proper nouns.
+translation-ur-03,translation,ur,en,base,B,1,2,1,1.333,Left the text in Urdu with trailing gibberish instead of translating into English.
+translation-ur-03,translation,ur,en,sft_base,C,1,5,5,3.667,Fluently written in English but completely unrelated to the source sentence.
+translation-ur-03,translation,ur,en,sft_cpt,D,1,5,5,3.667,Grammatical English sentence that hallucinates an entirely unrelated meaning.
+translation-ur-04,translation,ur,en,sft_base,A,1,5,5,3.667,This is a completely fabricated sentence unrelated to the encephalitis vaccine source text.
+translation-ur-04,translation,ur,en,base,B,1,2,1,1.333,It fails to translate into English and instead outputs a broken Urdu fragment with a typo.
+translation-ur-04,translation,ur,en,instruct,C,1,5,5,3.667,This provides an entirely hallucinated translation about political appointments rather than vaccines.
+translation-ur-04,translation,ur,en,sft_cpt,D,1,5,5,3.667,This invents a completely unrelated statement about foreign investment instead of translating the source.
+translation-ur-05,translation,ur,en,sft_cpt,A,1,1,5,2.333,The translation is completely incorrect and devolves into a long string of zeros.
+translation-ur-05,translation,ur,en,base,B,1,1,1,1.0,The response consists entirely of repetitive Urdu gibberish instead of an English translation.
+translation-ur-05,translation,ur,en,instruct,C,1,5,4,3.333,"Although fluent, the translation is completely fabricated and also unnecessarily repeats the original Urdu sentence."
+translation-ur-05,translation,ur,en,sft_base,D,1,5,5,3.667,"The sentence is fluent English, but the meaning is completely hallucinated and unrelated to the source text."
+translation-ur-06,translation,ur,en,instruct,A,1,5,5,3.667,"The English is fluent, but the translation is completely hallucinated and unrelated to the Urdu sentence."
+translation-ur-06,translation,ur,en,sft_cpt,B,1,5,5,3.667,"The response is fluent English, but the content is completely unrelated to the source text."
+translation-ur-06,translation,ur,en,sft_base,C,1,5,5,3.667,"The sentence is grammatical English, yet it has nothing to do with the Urdu prompt."
+translation-ur-06,translation,ur,en,base,D,1,1,1,1.0,The output consists purely of a repeated Urdu word and fails on all criteria.
+translation-ur-07,translation,ur,en,base,A,1,2,1,1.333,Failed to translate into English and produced garbled Persian and Urdu text.
+translation-ur-07,translation,ur,en,sft_base,B,1,5,5,3.667,"Fluent English, but the translation is completely hallucinated and unrelated to the source text."
+translation-ur-07,translation,ur,en,instruct,C,1,5,5,3.667,"Fluent English, but the translated sentence is entirely fabricated and incorrect."
+translation-ur-07,translation,ur,en,sft_cpt,D,1,5,5,3.667,"Fluent English, but the meaning is completely wrong and unrelated to the original Urdu sentence."
+translation-ur-08,translation,ur,en,base,A,1,2,2,1.667,"It fails to translate the sentence, mixing the original Urdu text with an unrelated English sentence."
+translation-ur-08,translation,ur,en,sft_base,B,1,5,5,3.667,The response is fluent English but completely hallucinates a statement about frame rates instead of translating the source.
+translation-ur-08,translation,ur,en,instruct,C,1,4,5,3.333,It produces a completely fabricated translation about a movie DVD rating rather than the given text.
+translation-ur-08,translation,ur,en,sft_cpt,D,1,5,5,3.667,The answer is written in grammatical English but invents false information about film cameras instead of translating.
+translation-ur-09,translation,ur,en,sft_base,A,1,4,5,3.333,The translation is completely unrelated to the source text and has a minor grammatical error.
+translation-ur-09,translation,ur,en,instruct,B,1,5,5,3.667,The output is fluent English but provides a completely fabricated translation unrelated to the Urdu text.
+translation-ur-09,translation,ur,en,sft_cpt,C,1,5,5,3.667,The output is fluent English but translates something entirely different from the given Urdu sentence.
+translation-ur-09,translation,ur,en,base,D,1,1,1,1.0,The answer is repetitive Urdu gibberish and fails to translate into English.
+translation-en-00,translation,en,ur,sft_cpt,A,1,4,5,3.333,"Written in fluent Urdu, but the content is completely unrelated to the source sentence."
+translation-en-00,translation,en,ur,instruct,B,1,1,5,2.333,Incoherent gibberish in Urdu with no relation to the source text.
+translation-en-00,translation,en,ur,sft_base,C,1,2,5,2.667,Unrelated and largely nonsensical Urdu sentences with broken grammar.
+translation-en-00,translation,en,ur,base,D,1,1,5,2.333,Ungrammatical gibberish in Urdu that does not translate the prompt.
+translation-en-01,translation,en,ur,sft_base,A,1,1,5,2.333,The translation is completely unrelated and ungrammatical gibberish.
+translation-en-01,translation,en,ur,instruct,B,1,1,5,2.333,The output is nonsensical gibberish that bears no relation to the source sentence.
+translation-en-01,translation,en,ur,base,C,1,1,5,2.333,"The response consists of repetitive, incoherent text unrelated to the prompt."
+translation-en-01,translation,en,ur,sft_cpt,D,1,5,5,3.667,"While grammatically fluent in Urdu, it hallucinates completely wrong roles and actions instead of translating the source text."
+translation-en-02,translation,en,ur,sft_cpt,A,1,2,5,2.667,"Written in Urdu, but the translation is completely hallucinated and grammatically awkward."
+translation-en-02,translation,en,ur,sft_base,B,1,1,5,2.333,Uses Urdu words but produces completely incoherent gibberish unrelated to the source text.
+translation-en-02,translation,en,ur,instruct,C,1,1,3,1.667,Nonsensical gibberish mixing Urdu and Persian words with no connection to the original sentence.
+translation-en-02,translation,en,ur,base,D,1,1,1,1.0,"Repetitive, meaningless output written mostly in Persian with an English prefix."
+translation-en-03,translation,en,ur,sft_base,A,1,2,5,2.667,"The text is in Urdu, but it is ungrammatical and completely unrelated to the source sentence."
+translation-en-03,translation,en,ur,sft_cpt,B,1,3,5,3.0,"It is written in Urdu with mostly natural phrasing, but the translation is completely wrong."
+translation-en-03,translation,en,ur,base,C,1,1,1,1.0,The response is in English with leaked system tokens and provides no Urdu translation.
+translation-en-03,translation,en,ur,instruct,D,1,1,2,1.333,The response is mostly in English and provides a nonsensical Persian-Urdu phrase instead of a valid translation.
+translation-en-04,translation,en,ur,base,A,1,1,5,2.333,Completely nonsensical Urdu words with no relation to the source sentence.
+translation-en-04,translation,en,ur,sft_cpt,B,1,1,5,2.333,Incoherent hallucination in Urdu that does not translate the prompt at all.
+translation-en-04,translation,en,ur,sft_base,C,1,1,5,2.333,Completely unrelated and ungrammatical gibberish in Urdu.
+translation-en-04,translation,en,ur,instruct,D,1,1,1,1.0,Nonsensical text written mostly in Persian with a few Urdu words.
+translation-en-05,translation,en,ur,base,A,1,1,3,1.667,"Complete gibberish unrelated to the source text, mixed with Persian words and an English word at the end."
+translation-en-05,translation,en,ur,sft_base,B,1,1,5,2.333,"Written in Urdu, but it is ungrammatical nonsense completely unrelated to the source sentence."
+translation-en-05,translation,en,ur,instruct,C,1,2,1,1.333,Written entirely in Persian instead of Urdu and does not translate the source meaning.
+translation-en-05,translation,en,ur,sft_cpt,D,1,1,5,2.333,"Written in Urdu, but consists of ungrammatical gibberish with no relation to the source text."
+translation-en-06,translation,en,ur,sft_base,A,1,2,5,2.667,The answer is completely unrelated to the source sentence and makes little sense.
+translation-en-06,translation,en,ur,sft_cpt,B,1,1,5,2.333,The output is nonsensical and completely unrelated to the translation prompt.
+translation-en-06,translation,en,ur,base,C,1,1,5,2.333,The answer consists of repetitive gibberish with no relation to the source text.
+translation-en-06,translation,en,ur,instruct,D,1,1,5,2.333,"The response is completely unrelated, heavily repetitive gibberish that cuts off mid-word."
+translation-en-07,translation,en,ur,sft_cpt,A,1,2,5,2.667,"The translation is completely inaccurate and semantically incoherent, though written entirely in Urdu."
+translation-en-07,translation,en,ur,instruct,B,1,1,5,2.333,The response is complete gibberish that fails to translate the source sentence.
+translation-en-07,translation,en,ur,base,C,1,1,1,1.0,The output is entirely in English with severe prompt leakage and does not provide any Urdu translation.
+translation-en-07,translation,en,ur,sft_base,D,1,2,5,2.667,The response is an unrelated hallucination in Urdu that makes no sense in relation to the prompt.
+translation-en-08,translation,en,ur,base,A,1,1,1,1.0,Does not translate into Urdu at all and instead outputs English and Spanish repetition.
+translation-en-08,translation,en,ur,sft_cpt,B,1,1,5,2.333,Produces complete gibberish in Urdu that is completely unrelated to the source sentence.
+translation-en-08,translation,en,ur,sft_base,C,1,1,5,2.333,Produces ungrammatical Urdu gibberish with no relation to the meaning of the prompt.
+translation-en-08,translation,en,ur,instruct,D,1,1,2,1.333,Outputs nonsensical text mixed heavily with Persian and completely fails the translation.
+translation-en-09,translation,en,ur,base,A,1,1,5,2.333,Complete gibberish consisting only of repeated Urdu auxiliary verbs.
+translation-en-09,translation,en,ur,sft_cpt,B,1,2,5,2.667,Nonsensical mistranslation in Urdu with awkward phrasing that fails to convey the source meaning.
+translation-en-09,translation,en,ur,instruct,C,1,2,1,1.333,Written mostly in Persian rather than Urdu and consists of completely unrelated hallucinated content.
+translation-en-09,translation,en,ur,sft_base,D,1,2,5,2.667,"Written in Urdu script and words, but the sentence is incoherent gibberish unrelated to the prompt."

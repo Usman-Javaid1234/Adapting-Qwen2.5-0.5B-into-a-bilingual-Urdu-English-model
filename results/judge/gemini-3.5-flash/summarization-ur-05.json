@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-05",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "It is written in Urdu, but the summary is poor, unnatural, and disjointed."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is complete gibberish in Gurmukhi script (Punjabi), failing the prompt entirely."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "The response is in English instead of Urdu and provides a translation instead of a summary."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "The summary completely hallucinates content, claiming making tutorial videos is illegal and immoral."
+  }
+ }
+}

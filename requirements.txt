@@ -1,0 +1,20 @@
+# Install PyTorch with CUDA first (pick the command for your driver at https://pytorch.org):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# then:  pip install -r requirements.txt
+transformers>=5.0
+peft>=0.15
+accelerate
+datasets
+huggingface_hub
+pyarrow
+numpy
+regex
+sacrebleu
+google-genai
+gradio>=5
+matplotlib
+pandas
+jupyter
+nbformat
+# only for --full (full fine-tuning with 8-bit AdamW):
+bitsandbytes

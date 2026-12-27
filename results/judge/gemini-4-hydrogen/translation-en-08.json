@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-08",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "Does not translate into Urdu at all and instead outputs English and Spanish repetition."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Produces complete gibberish in Urdu that is completely unrelated to the source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Produces ungrammatical Urdu gibberish with no relation to the meaning of the prompt."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "Outputs nonsensical text mixed heavily with Persian and completely fails the translation."
+  }
+ }
+}

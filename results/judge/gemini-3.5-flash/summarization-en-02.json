@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-02",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the length constraint, but incorrectly restricts the locations to just England and Scotland."
+  },
+  "B": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Captures the essence well within two sentences, though it mentions 'England and Wales' while omitting Scotland and Northern Ireland."
+  },
+  "C": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fails the constraint of writing one or two sentences by providing three sentences."
+  },
+  "D": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Directly copies the first two sentences of the text, missing key context such as the Battle of the Somme."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-02",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Inaccurately limits the commemorations to England and Scotland while omitting key context about the Battle of the Somme."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Inaccurately states the events are only across England and Wales, misclassifies the Manchester procession as an overnight event, and repeats the word 'events'."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Violates the two-sentence limit, distorts the quote to claim nearly every family was a casualty, and has a spacing typo in '600, 000'."
+  },
+  "D": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Copies the first two sentences almost verbatim and fails to mention the Battle of the Somme or what the vigil commemorates."
+  }
+ }
+}

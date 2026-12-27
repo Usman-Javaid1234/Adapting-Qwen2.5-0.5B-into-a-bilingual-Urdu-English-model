@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-05",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The summary is incoherent, misses the main point, and contains awkward repetition."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is gibberish written in Gurmukhi script instead of Urdu."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 1,
+   "comment": "It is written in English and attempts a translation rather than an Urdu summary."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Although written in grammatical Urdu, it hallucinates claims about illegality that are absent from the source text."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-08",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Factually incorrect as it states a merger occurred, which the source text explicitly denies."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, concise, and well-written one-sentence summary of the article."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Excellent summary that captures key aspects of the text accurately and fluently."
+  },
+  "D": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate and well-written concise summary of the provided text."
+  }
+ }
+}

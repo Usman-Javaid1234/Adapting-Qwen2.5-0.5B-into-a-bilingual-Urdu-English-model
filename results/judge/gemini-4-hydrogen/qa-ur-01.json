@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-01",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is completely nonsensical gibberish that fails to answer the question."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer provides fabricated, incoherent numbers and makes no sense grammatically or factually."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 1,
+   "comment": "The response is completely off-topic, written in English instead of Urdu, and ends with code artifacts."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer gives a wrong number and ungrammatically repeats words from the question."
+  }
+ }
+}

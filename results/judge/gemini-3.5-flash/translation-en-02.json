@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-02",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The translation is completely inaccurate and fails to capture the meaning of the original sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The output is completely incoherent gibberish despite using Urdu script."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 4,
+   "comment": "The output is nonsensical gibberish containing Persian words mixed with Urdu script."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The output is a repetitive loop of Persian/Urdu gibberish with English labels."
+  }
+ }
+}

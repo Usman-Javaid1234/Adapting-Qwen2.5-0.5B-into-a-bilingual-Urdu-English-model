@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-04",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Starts with garbled words, cuts off mid-word, and fails to provide a complete two-to-three-sentence summary."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate and fluent, but only copies one sentence from the text and misses key details like the arrests and critical condition."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Only one sentence adapted from the headline, with an ungrammatical stray word and awkward punctuation."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "Written in English instead of Urdu and hallucinates a completely unrelated story."
+  }
+ }
+}

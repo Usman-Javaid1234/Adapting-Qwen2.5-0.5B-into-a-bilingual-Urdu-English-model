@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-04",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Concise, accurate, and natural answer in English."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, complete, and fluent full-sentence response in English."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, complete, and natural sentence in English."
+  },
+  "D": {
+   "correctness": 4,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The factual answer is correct, but it ends with a nonsensical fragment."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-08",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "base",
+  "C": "sft_cpt",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Invents false facts conflating the stray headline with Pervez Khattak, has grammatical errors, and fails to summarize the text in 2-3 sentences."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Completely irrelevant and ungrammatical gibberish."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Hallucinates Khawaja Asif's title as President of Sarhad Province, omits the main summary points, and is only one sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "Written entirely in English and provides completely hallucinated content claiming to be an Urdu translation."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the sentence limit and captures the main action, though it inaccurately pluralizes 'schools' and conflates pupils' behavioral issues with the council's reasoning."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and fabricates how the council learned about the issue and its intentions."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and wrongly identifies Paul Brennan as the head teacher instead of Lesley Boyd."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit, misidentifies Paul Brennan as the head teacher, and confuses who is conducting the unannounced visits."
+  }
+ }
+}

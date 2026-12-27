@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-06",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Correct, clear, and well-explained calculation in natural English."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate calculation with clean mathematical formatting and fluent English."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Correct and clear step-by-step explanation in natural English."
+  },
+  "D": {
+   "correctness": 5,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Gives the correct answer concisely, though it ends with a stray gibberish fragment."
+  }
+ }
+}

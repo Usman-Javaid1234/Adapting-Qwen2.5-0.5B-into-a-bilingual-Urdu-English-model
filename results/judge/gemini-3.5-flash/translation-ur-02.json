@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-02",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 3,
+   "comment": "The response repeats the original Urdu sentence and adds completely unrelated text about the Pakistani Coast Guard."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The response is completely off-topic and fails to translate the text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 4,
+   "comment": "The response fails to translate the prompt and gives a nonsensical translation of a single phrase."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely hallucinated and fails to capture any key facts from the original sentence."
+  }
+ }
+}

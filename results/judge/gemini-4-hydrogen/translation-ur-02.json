@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-02",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 3,
+   "comment": "Repeats the Urdu prompt with a typo and follows it with unrelated, truncated English text about the Pakistani Coast Guard."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluent English, but completely unrelated to the Urdu source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 4,
+   "comment": "Fails to translate the sentence and provides a nonsensical translation of a misspelled Urdu phrase."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluent English, but the content is hallucinated and does not match the meaning of the source sentence."
+  }
+ }
+}

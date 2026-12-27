@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-07",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Contains factual errors, incorrectly stating the paintings were exported to England rather than facing an export bar to stay in the UK."
+  },
+  "B": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Factually accurate and well-written summary, though it exceeds the requested one or two sentences limit."
+  },
+  "C": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Vague, misses key details like the £5.5m required, and exceeds the two-sentence limit."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains major hallucinations (e.g., claiming the bar is extended until 2024) and fails the sentence length constraint."
+  }
+ }
+}

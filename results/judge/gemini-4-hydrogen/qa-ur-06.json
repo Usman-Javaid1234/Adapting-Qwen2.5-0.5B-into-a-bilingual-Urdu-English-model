@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-06",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer consists of only a single word and provides no meaningful information."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "It merely repeats the prompt followed by incomprehensible gibberish."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The answer is factually incorrect and semantically nonsensical despite forming a complete sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "It identifies the wrong sport and uses slightly unnatural phrasing."
+  }
+ }
+}

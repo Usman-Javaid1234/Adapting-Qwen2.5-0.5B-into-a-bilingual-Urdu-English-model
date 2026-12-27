@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-00",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Falsely states that Jones has already been replaced and uses three sentences instead of one or two."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Completely inaccurate summary claiming he has already been replaced by a new candidate."
+  },
+  "C": {
+   "correctness": 4,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Captures the main point within the sentence limit, though it slightly mischaracterizes the potential removal as a resignation and has minor phrasing awkwardness."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains multiple factual errors, including claiming he was already ousted and that cabinet members resigned, and exceeds the sentence limit."
+  }
+ }
+}

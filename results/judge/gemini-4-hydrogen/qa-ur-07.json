@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Factually wrong and slightly awkward since it gives a random year instead of stating no woman has held the office."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Grammatically fluent Urdu, but completely false as Donald Trump is a man and no woman has been US president."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Complete gibberish in Urdu words that fails to answer the question."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Contains a typo, broken grammar, and factually incorrect information."
+  }
+ }
+}

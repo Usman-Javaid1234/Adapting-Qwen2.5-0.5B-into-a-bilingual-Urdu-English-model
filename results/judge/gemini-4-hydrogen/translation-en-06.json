@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-06",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The answer is completely unrelated to the source sentence and makes little sense."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The output is nonsensical and completely unrelated to the translation prompt."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer consists of repetitive gibberish with no relation to the source text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is completely unrelated, heavily repetitive gibberish that cuts off mid-word."
+  }
+ }
+}

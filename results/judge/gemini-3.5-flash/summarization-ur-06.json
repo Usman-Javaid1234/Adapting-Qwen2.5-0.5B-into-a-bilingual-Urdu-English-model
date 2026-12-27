@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-06",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_base",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 1,
+   "comment": "The response is in English and completely hallucinates medical and death details not present in the original text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Falsely identifies her as a Pakistani cricketer and forms an ungrammatical, incomplete sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is just a two-word question and does not provide a summary at all."
+  },
+  "D": {
+   "correctness": 3,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Written in Urdu and relevant, though it conflates the 2021 World Cup qualifiers with her T20I debut tournament."
+  }
+ }
+}

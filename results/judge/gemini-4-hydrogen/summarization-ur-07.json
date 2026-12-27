@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "instruct",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Incomplete, grammatically garbled, and cuts off mid-sentence while missing most of the summary."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "Written entirely in English and consists of a completely hallucinated story unrelated to the prompt."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 4,
+   "comment": "Consists solely of a single Urdu word repeated endlessly with no meaning."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Contains unnatural phrasing, hallucinates 20 deaths and 15 injuries, and omits the main points."
+  }
+ }
+}

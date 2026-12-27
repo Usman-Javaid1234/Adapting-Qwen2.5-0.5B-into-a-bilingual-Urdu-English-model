@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-09",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Factually incorrect because it states oxygen instead of carbon dioxide."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, clear, and completely answers the question in natural English."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Correctly identifies carbon dioxide, but falsely claims plants produce it during photosynthesis rather than taking it in."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Factually incorrect regarding the gas humans exhale and ends with gibberish text."
+  }
+ }
+}

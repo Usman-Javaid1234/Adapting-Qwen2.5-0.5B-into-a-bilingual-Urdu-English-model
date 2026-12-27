@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-08",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Complete gibberish that does not answer the prompt."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Nonsensical and factually wrong, incorrectly claiming that 'Jahiliyyah era' is the poet's name."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "Completely off-topic English text about Karachi containing system prompt leakage."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 3,
+   "comment": "Incoherent mix of Persian and broken Urdu that fails to answer the question."
+  }
+ }
+}

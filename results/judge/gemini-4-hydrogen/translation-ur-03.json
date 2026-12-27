@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Completely mistranslated with nonsensical proper nouns."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "Left the text in Urdu with trailing gibberish instead of translating into English."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluently written in English but completely unrelated to the source sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Grammatical English sentence that hallucinates an entirely unrelated meaning."
+  }
+ }
+}

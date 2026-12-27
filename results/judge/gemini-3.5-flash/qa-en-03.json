@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_base",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Incorrectly attributes the blue color to water droplets and fails to follow the two-sentence length constraint."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains several scientific inaccuracies and fails the two-sentence length constraint."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the sentence count but provides a completely scientifically inaccurate explanation."
+  },
+  "D": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Provides a clear and scientifically accurate explanation, though it uses three sentences instead of two."
+  }
+ }
+}

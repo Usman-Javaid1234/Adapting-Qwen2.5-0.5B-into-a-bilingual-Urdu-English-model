@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-09",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 4,
+   "comment": "Total gibberish with extreme repetition and no relevant information."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Completely false and nonsensical hallucination, though written in Urdu."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "An incomplete and ungrammatical sentence fragment that does not answer the question."
+  },
+  "D": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Correctly identifies him as a Pakistani actor in fluent Urdu, but inaccurately uses past tense implying he is deceased."
+  }
+ }
+}

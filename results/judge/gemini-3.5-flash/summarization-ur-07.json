@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-07",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "instruct",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Incomplete, redundant summary that cuts off abruptly mid-sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "Written in English instead of Urdu with completely hallucinated content unrelated to the text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Unusable output consisting of a single Urdu word repeated continuously."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Fails to summarize accurately and hallucinates false numbers of casualties not present in the text."
+  }
+ }
+}

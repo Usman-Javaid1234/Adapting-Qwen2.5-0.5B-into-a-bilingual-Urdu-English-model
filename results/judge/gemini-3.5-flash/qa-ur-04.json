@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-04",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "The answer is completely incorrect, claiming the full term means 'company'."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer is incomplete and consists of a single irrelevant word."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The answer is completely incorrect and grammatically awkward."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "The answer is completely incorrect, claiming the full term means 'business'."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-07",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "base",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The output is completely unrelated to the source text and reads like a hallucinated sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The text is gibberish and fails to translate the source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response leaks system prompts, remains entirely in English, and fails to provide an Urdu translation."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The output is completely hallucinated and entirely unrelated to the original English sentence."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-02",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The answer consists entirely of repetitive gibberish and symbols."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "It is only one sentence, omits most key points, and begins with an ungrammatical phrase."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "The response is written in English and contains completely fabricated, repetitive content."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Although written in fluent Urdu, it severely distorts the facts by falsely claiming Naidu and Jagan made an electoral pact."
+  }
+ }
+}

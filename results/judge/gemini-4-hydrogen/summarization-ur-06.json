@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-06",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_base",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 1,
+   "comment": "Written mostly in English and completely hallucinates facts about her death and illnesses."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Incorrectly identifies her as a Pakistani cricketer, has grammar errors, and fails to summarize the text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Only outputs a misspelled two-word question instead of a summary."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Only one sentence long and inaccurately states she played T20I cricket in the 2021 World Cup Qualifier."
+  }
+ }
+}

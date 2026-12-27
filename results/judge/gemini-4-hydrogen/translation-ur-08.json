@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-08",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 2,
+   "comment": "It fails to translate the sentence, mixing the original Urdu text with an unrelated English sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The response is fluent English but completely hallucinates a statement about frame rates instead of translating the source."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "It produces a completely fabricated translation about a movie DVD rating rather than the given text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The answer is written in grammatical English but invents false information about film cameras instead of translating."
+  }
+ }
+}

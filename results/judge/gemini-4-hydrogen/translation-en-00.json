@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-00",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Written in fluent Urdu, but the content is completely unrelated to the source sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Incoherent gibberish in Urdu with no relation to the source text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Unrelated and largely nonsensical Urdu sentences with broken grammar."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Ungrammatical gibberish in Urdu that does not translate the prompt."
+  }
+ }
+}

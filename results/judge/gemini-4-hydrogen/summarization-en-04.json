@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-04",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_base",
+  "C": "sft_cpt",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The summary contains severe factual errors, misidentifying the campaigners as artists and getting the location, number of ships, and death toll wrong."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "It exceeds the two-sentence limit and misrepresents the text by implying Bilocca created the artwork and that the artwork itself might become a film."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The summary invents facts not present in the article, including claims about it being Hull's first mural and aiming to inspire action on current maritime safety."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "It exceeds the two-sentence limit, misses the main point about safety reforms, and hallucinates that the mural inspired other artists."
+  }
+ }
+}

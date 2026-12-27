@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-01",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and wrongly states the film has already boosted tourism through other programs."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Conflates the new documentary with older programmes by claiming it showcases the region through Island Parish and Balamory."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Exceeds two sentences, invents a title, writes awkwardly, and falsely claims this film already saw increased visitor numbers."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Misidentifies the new four-part series as being titled Island Parish, which was an earlier programme."
+  }
+ }
+}

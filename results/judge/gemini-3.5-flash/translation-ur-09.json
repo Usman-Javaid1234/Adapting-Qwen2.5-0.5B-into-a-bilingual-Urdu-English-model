@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-09",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "The translation is completely incorrect and unrelated to the source text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The provided translation is entirely hallucinated and unrelated to the original sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely incorrect and bears no relation to the source text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The output consists of repetitive Urdu words and fails to provide any translation."
+  }
+ }
+}

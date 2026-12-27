@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-06",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, concise, and correctly adheres to the one-to-two sentence constraint."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Falsely states the UK government is considering reimbursement and misinterprets the funding threshold rule."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Incorrectly states the Home Office is requesting reimbursement and exceeds the sentence limit."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Misrepresents the 1% threshold rule, misattributes the inspectorate, and exceeds the sentence limit."
+  }
+ }
+}

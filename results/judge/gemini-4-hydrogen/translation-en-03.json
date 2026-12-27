@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-03",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The text is in Urdu, but it is ungrammatical and completely unrelated to the source sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "It is written in Urdu with mostly natural phrasing, but the translation is completely wrong."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is in English with leaked system tokens and provides no Urdu translation."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The response is mostly in English and provides a nonsensical Persian-Urdu phrase instead of a valid translation."
+  }
+ }
+}

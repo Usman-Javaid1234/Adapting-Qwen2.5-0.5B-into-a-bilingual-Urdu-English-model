@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-05",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 3,
+   "comment": "Complete gibberish unrelated to the source text, mixed with Persian words and an English word at the end."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Written in Urdu, but it is ungrammatical nonsense completely unrelated to the source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "Written entirely in Persian instead of Urdu and does not translate the source meaning."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Written in Urdu, but consists of ungrammatical gibberish with no relation to the source text."
+  }
+ }
+}

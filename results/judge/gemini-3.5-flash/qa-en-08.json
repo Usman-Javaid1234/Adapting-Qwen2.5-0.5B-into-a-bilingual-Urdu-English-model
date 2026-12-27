@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-08",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Provides two accurate and well-explained differences between viruses and bacteria."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains factual inaccuracies regarding bacterial size ranges and viral replication methods."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Contains multiple scientific errors, provides more than requested, and cuts off mid-sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains severe biological errors, such as claiming viruses have cell walls and bacteria cannot infect organisms."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-02",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 4,
+   "fluency": 3,
+   "language": 4,
+   "comment": "The main answer is correct, but it ends with a stray non-English word."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, fluent, and direct answer."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, fluent, and direct answer."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Contains factual errors, incorrectly describing Jupiter as the sixth-largest planet from the sun."
+  }
+ }
+}

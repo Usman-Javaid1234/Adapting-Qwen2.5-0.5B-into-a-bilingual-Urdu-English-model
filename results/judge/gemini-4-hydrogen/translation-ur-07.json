@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "Failed to translate into English and produced garbled Persian and Urdu text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluent English, but the translation is completely hallucinated and unrelated to the source text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluent English, but the translated sentence is entirely fabricated and incorrect."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Fluent English, but the meaning is completely wrong and unrelated to the original Urdu sentence."
+  }
+ }
+}

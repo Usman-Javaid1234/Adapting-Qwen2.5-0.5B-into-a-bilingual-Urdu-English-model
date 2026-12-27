@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-08",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer is complete gibberish and does not address the question at all."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The answer is nonsensical, falsely claiming the poet's name is Jahiliyyah era."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is entirely off-topic, mostly in English, and suffers from severe prompt leakage and repetition."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The answer is ungrammatical gibberish mixing Persian and Urdu without answering the question."
+  }
+ }
+}

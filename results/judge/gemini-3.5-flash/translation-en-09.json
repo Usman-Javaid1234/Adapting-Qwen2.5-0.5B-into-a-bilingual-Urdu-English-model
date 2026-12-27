@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-09",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response consists entirely of repeated gibberish Urdu words and fails to translate the prompt."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The translation is nonsensical and completely distorts the meaning of the original sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is written in Persian instead of Urdu and is completely irrelevant."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is a collection of random Urdu words that make no sense and fail to translate the prompt."
+  }
+ }
+}

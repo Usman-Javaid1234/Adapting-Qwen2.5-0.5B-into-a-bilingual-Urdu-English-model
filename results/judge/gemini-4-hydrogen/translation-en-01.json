@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-01",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "instruct",
+  "C": "base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The translation is completely unrelated and ungrammatical gibberish."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The output is nonsensical gibberish that bears no relation to the source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response consists of repetitive, incoherent text unrelated to the prompt."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "While grammatically fluent in Urdu, it hallucinates completely wrong roles and actions instead of translating the source text."
+  }
+ }
+}

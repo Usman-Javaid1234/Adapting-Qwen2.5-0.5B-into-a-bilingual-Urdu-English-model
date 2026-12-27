@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-09",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Complete gibberish consisting only of repeated Urdu auxiliary verbs."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Nonsensical mistranslation in Urdu with awkward phrasing that fails to convey the source meaning."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "Written mostly in Persian rather than Urdu and consists of completely unrelated hallucinated content."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Written in Urdu script and words, but the sentence is incoherent gibberish unrelated to the prompt."
+  }
+ }
+}

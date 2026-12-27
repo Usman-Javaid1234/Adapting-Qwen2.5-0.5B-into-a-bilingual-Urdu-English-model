@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-07",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 3,
+   "language": 5,
+   "comment": "Factually incorrect as no woman has served as US president, and the response falsely references 1963."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Factually incorrect as no woman has been US president and Trump is a man."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Completely incoherent gibberish."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Factually incorrect, contains a typo in 'امریکی', and is grammatically broken."
+  }
+ }
+}

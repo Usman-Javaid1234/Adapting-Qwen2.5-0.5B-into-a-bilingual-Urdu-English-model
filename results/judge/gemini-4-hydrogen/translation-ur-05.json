@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-05",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The translation is completely incorrect and devolves into a long string of zeros."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response consists entirely of repetitive Urdu gibberish instead of an English translation."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 4,
+   "comment": "Although fluent, the translation is completely fabricated and also unnecessarily repeats the original Urdu sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The sentence is fluent English, but the meaning is completely hallucinated and unrelated to the source text."
+  }
+ }
+}

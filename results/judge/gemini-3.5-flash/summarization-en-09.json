@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-09",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The summary contains an inaccuracy, claiming the dog was 'returning to its owner' during the attack."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "It provides a decent summary, though it slightly misinterprets the text regarding whether the dog was officially classed as dangerous."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response simply copies the article verbatim without summarizing and cuts off mid-sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response simply copies the article verbatim without summarizing and cuts off mid-sentence."
+  }
+ }
+}

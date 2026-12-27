@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The translation is completely inaccurate and produces a nonsensical Urdu sentence unrelated to the prompt."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The output is completely incorrect and hallucinates a meaning unrelated to the original English text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The model failed to translate the sentence and instead printed corrupted system instructions and prompt text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "The response outputs Persian phrase gibberish rather than a valid Urdu translation of the prompt."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-04",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely incorrect and hallucinated content about minimum wage."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "The response is an incomplete sentence written in misspelled Urdu instead of English."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is entirely hallucinated and unrelated to the source text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely incorrect and hallucinated content about foreign investment."
+  }
+ }
+}

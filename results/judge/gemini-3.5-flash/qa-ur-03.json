@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response is tautological, unhelpful, and does not specify which types of radiation bring solar energy."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 4,
+   "comment": "The text is grammatically incorrect and makes no sense."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer consists of nonsensical, completely irrelevant text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The output is just a long string of numbers and completely fails to answer the prompt."
+  }
+ }
+}

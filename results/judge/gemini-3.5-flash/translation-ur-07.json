@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-07",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 1,
+   "comment": "The response is written in Urdu instead of English and fails to translate the sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely hallucinated and bears no resemblance to the original text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is entirely incorrect and completely unrelated to the source sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely inaccurate and invents entirely wrong context."
+  }
+ }
+}

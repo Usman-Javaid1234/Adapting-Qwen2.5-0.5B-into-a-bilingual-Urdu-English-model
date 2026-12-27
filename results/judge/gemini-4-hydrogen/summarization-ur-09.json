@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-09",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 1,
+   "comment": "Written in English and completely hallucinated content unrelated to the source text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Inaccurate one-sentence response that invents an electoral context and fails to summarize the article."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Ungrammatical copy-paste of source fragments that cuts off mid-word and misses the main conclusion."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Incoherent and repetitive gibberish with no summary content."
+  }
+ }
+}

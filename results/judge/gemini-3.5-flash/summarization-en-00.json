@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-00",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Inaccurate, as it claims he has already been replaced when the vote has not yet occurred."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Factually incorrect, stating he has already been replaced."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, concise, and correctly captures that the no-confidence vote is a future event."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Incorrectly states he has already been ousted and exceeds the two-sentence limit."
+  }
+ }
+}

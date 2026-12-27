@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-00",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is completely repetitive hallucinated gibberish and fails the task entirely."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response is nonsensical Urdu text that does not summarize the provided poem."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 1,
+   "comment": "The response is written in English instead of Urdu, and the summary itself is inaccurate to the text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The assistant simply copied parts of the prompt text without writing a summary and cut off mid-sentence."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-08",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_base",
+  "C": "instruct",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 2,
+   "comment": "Failed to translate the sentence, largely repeating the Urdu text with added hallucinated English content."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely hallucinated and entirely unrelated to the source text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The response provides a completely hallucinated sentence that has nothing to do with the original Urdu text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely hallucinated, factual nonsense, and unrelated to the provided sentence."
+  }
+ }
+}

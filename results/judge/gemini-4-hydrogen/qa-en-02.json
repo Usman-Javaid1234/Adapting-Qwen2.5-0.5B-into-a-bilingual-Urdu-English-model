@@ -1,0 +1,36 @@
+{
+ "id": "qa-en-02",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 4,
+   "fluency": 3,
+   "language": 4,
+   "comment": "Correct answer but includes an extraneous non-English word at the end."
+  },
+  "B": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, concise, and natural English response."
+  },
+  "C": {
+   "correctness": 5,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate, concise, and natural English response."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Identifies Jupiter correctly, but contradicts itself by calling it the sixth-largest planet from the sun."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-02",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Complete gibberish that does not answer the question at all."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Repeats the prompt and hallucinates a nonsensical numbered list with years."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Completely incorrect and nonsensical answer despite forming a roughly grammatical sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Completely irrelevant and nonsensical response that fails to name the bacteria."
+  }
+ }
+}

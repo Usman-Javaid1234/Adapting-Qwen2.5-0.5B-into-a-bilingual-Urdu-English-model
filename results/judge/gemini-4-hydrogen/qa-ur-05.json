@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-05",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "Off-topic answer mixing English with repetitive Urdu gibberish."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "Completely nonsensical Urdu text that does not answer the question."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Grammatically fluent in Urdu, but states the wrong year (1965 instead of 1958)."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "Ungrammatical and nonsensical Urdu sentence that fails to give a date."
+  }
+ }
+}

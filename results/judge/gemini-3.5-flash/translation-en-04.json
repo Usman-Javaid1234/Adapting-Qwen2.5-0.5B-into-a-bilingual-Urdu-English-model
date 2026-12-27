@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-04",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "This answer is ungrammatical gibberish that bears no relation to the original sentence."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "This is a nonsensical output that completely fails to translate the source text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "This answer is a hallucinated, meaningless sentence that does not translate the source text."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "This response is mostly written in Persian instead of Urdu and is entirely inaccurate."
+  }
+ }
+}

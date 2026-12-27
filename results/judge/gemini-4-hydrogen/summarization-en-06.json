@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-06",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "instruct",
+  "C": "sft_cpt",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Accurate and adheres to the sentence limit, though it omits the context about asylum seekers and protests."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Inaccurately claims the UK government is considering reimbursement and reverses the 1% funding rule."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit, is slightly repetitive, and falsely states the Home Office is asking for the reimbursement."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and misstates both the Home Office funding threshold and which inspectorate launched the investigation."
+  }
+ }
+}

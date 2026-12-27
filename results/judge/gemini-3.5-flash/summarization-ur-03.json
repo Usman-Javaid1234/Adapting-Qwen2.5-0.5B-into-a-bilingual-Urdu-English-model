@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The model simply copied a truncated fragment of the poem instead of summarizing the text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The summary consists of incomplete, ungrammatical sentences and fails to convey the text's key points."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 4,
+   "language": 1,
+   "comment": "The response is entirely in English and hallucinates facts completely unrelated to the provided text."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 2,
+   "language": 4,
+   "comment": "The model copied a sentence from the source text but cut off abruptly mid-word with a random English word."
+  }
+ }
+}

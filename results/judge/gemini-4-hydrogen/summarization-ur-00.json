@@ -1,0 +1,36 @@
+{
+ "id": "summarization-ur-00",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The answer is pure gibberish consisting of a single repeated Urdu word."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is incoherent, ungrammatical, and completely unrelated to the source text."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 1,
+   "comment": "The answer is written in the wrong language and completely misinterprets the poem's content."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The assistant merely copied the beginning of the prompt and cut off mid-sentence instead of summarizing."
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-05",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_base",
+  "B": "sft_cpt",
+  "C": "instruct",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 3,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and misattributes the police statement about criminal offences to a civil aviation authority."
+  },
+  "B": {
+   "correctness": 3,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit, refers to 'the pens' without prior mention of lasers, and omits the safety risk to pilots."
+  },
+  "C": {
+   "correctness": 4,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the length constraint accurately and fluently, though it omits the political call to reclassify laser pens and the Gatwick context."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Well-written and within the length limit, but falsely changes 'endanger hundreds of lives' to 'thousands of deaths'."
+  }
+ }
+}

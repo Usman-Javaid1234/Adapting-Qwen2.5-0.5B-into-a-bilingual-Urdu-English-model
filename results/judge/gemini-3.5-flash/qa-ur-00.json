@@ -1,0 +1,36 @@
+{
+ "id": "qa-ur-00",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "sft_base",
+  "C": "base",
+  "D": "instruct"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response misinterprets purchasing power and provides an inaccurate, rambling explanation."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is grammatically incomplete, incoherent, and fails to answer the prompt."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is random gibberish and completely irrelevant to the prompt."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response is written in English instead of Urdu and addresses an unrelated topic."
+  }
+ }
+}

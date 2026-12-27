@@ -1,0 +1,36 @@
+{
+ "id": "summarization-en-03",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "base",
+  "C": "sft_base",
+  "D": "sft_cpt"
+ },
+ "scores": {
+  "A": {
+   "correctness": 3,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Follows the length constraint, but incorrectly refers to 'schools' in plural and lacks some precision."
+  },
+  "B": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and contains several factual inaccuracies regarding the article's details."
+  },
+  "C": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the two-sentence limit and misidentifies Paul Brennan as the head teacher."
+  },
+  "D": {
+   "correctness": 2,
+   "fluency": 5,
+   "language": 5,
+   "comment": "Exceeds the sentence limit and contains factual errors regarding roles and details from the text."
+  }
+ }
+}

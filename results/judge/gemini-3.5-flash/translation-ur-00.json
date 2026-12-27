@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-00",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "instruct",
+  "B": "sft_cpt",
+  "C": "sft_base",
+  "D": "base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is completely hallucinated and historically inaccurate, failing to reflect the source text."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is inaccurate and changes key details such as the century and location."
+  },
+  "C": {
+   "correctness": 3,
+   "fluency": 4,
+   "language": 5,
+   "comment": "Captures the general idea of European colonization and Vasco da Gama, but misses the key detail about discovering the Cape Route."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 2,
+   "comment": "Includes unrequested text, completely hallucinated content, mixed languages, and gibberish."
+  }
+ }
+}

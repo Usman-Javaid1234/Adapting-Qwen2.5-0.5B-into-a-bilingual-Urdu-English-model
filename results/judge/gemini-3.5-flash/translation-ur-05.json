@@ -1,0 +1,36 @@
+{
+ "id": "translation-ur-05",
+ "judge_model": "gemini-3.5-flash",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "base",
+  "C": "instruct",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is a hallucination containing a repetitive, nonsense string of digits."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The response consists entirely of repetitive Urdu words and fails to provide an English translation."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The provided translation is completely hallucinated and unrelated to the original Urdu sentence."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 5,
+   "language": 5,
+   "comment": "The translation is entirely hallucinated and fails to convey the meaning of the source text."
+  }
+ }
+}

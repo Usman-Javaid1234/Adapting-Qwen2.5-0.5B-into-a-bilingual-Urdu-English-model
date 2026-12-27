@@ -1,0 +1,36 @@
+{
+ "id": "translation-en-07",
+ "judge_model": "gemini-4-hydrogen",
+ "label_to_model": {
+  "A": "sft_cpt",
+  "B": "instruct",
+  "C": "base",
+  "D": "sft_base"
+ },
+ "scores": {
+  "A": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The translation is completely inaccurate and semantically incoherent, though written entirely in Urdu."
+  },
+  "B": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 5,
+   "comment": "The response is complete gibberish that fails to translate the source sentence."
+  },
+  "C": {
+   "correctness": 1,
+   "fluency": 1,
+   "language": 1,
+   "comment": "The output is entirely in English with severe prompt leakage and does not provide any Urdu translation."
+  },
+  "D": {
+   "correctness": 1,
+   "fluency": 2,
+   "language": 5,
+   "comment": "The response is an unrelated hallucination in Urdu that makes no sense in relation to the prompt."
+  }
+ }
+}
